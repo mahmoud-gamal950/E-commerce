@@ -1,0 +1,10 @@
+.styleProducts .btn{
+    opacity: 0;
+    transform: translateY(100%);
+    transition: all 1s;
+}
+
+.styleProducts:hover .btn{
+    opacity: 1;
+    transform: translateY(0);
+}

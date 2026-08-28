@@ -1,0 +1,137 @@
+/* Navbar */
+.navbar .nav-link {
+color: #333;
+font-weight: 500;
+transition: 0.3s;
+}
+
+.navbar .nav-link:hover {
+color: #198754;
+}
+
+.navbar .nav-link.active {
+color: #198754 !important;
+}
+
+.cart-badge {
+position: absolute;
+top: -2px;
+right: -8px;
+background-color: #198754;
+color: white;
+width: 20px;
+height: 20px;
+border-radius: 50%;
+font-size: 12px;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+/* Footer */
+.social-icons i {
+cursor: pointer;
+transition: 0.3s;
+font-size: 18px;
+}
+
+.social-icons i:hover {
+color: #198754;
+transform: scale(1.2);
+}
+
+.footer-section {
+background-color: #111827;
+color: white;
+padding: 70px 0 25px;
+margin-top: 80px;
+}
+
+.footer-logo {
+font-size: 32px;
+font-weight: 700;
+margin-bottom: 20px;
+}
+
+.footer-text {
+color: #9ca3af;
+line-height: 1.8;
+}
+
+.footer-title {
+font-size: 20px;
+margin-bottom: 20px;
+font-weight: 600;
+}
+
+.footer-links li {
+margin-bottom: 12px;
+color: #9ca3af;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.footer-links li:hover {
+color: #22c55e;
+transform: translateX(5px);
+}
+
+.footer-social i {
+width: 40px;
+height: 40px;
+background-color: #1f2937;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.footer-social i:hover {
+background-color: #22c55e;
+transform: translateY(-5px);
+}
+
+.footer-contact p {
+color: #9ca3af;
+}
+
+.footer-line {
+margin: 40px 0 25px;
+border-color: rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom {
+color: #9ca3af;
+}
+
+.payment-methods i {
+font-size: 32px;
+cursor: pointer;
+transition: 0.3s;
+}
+
+.payment-methods i:hover {
+color: #22c55e;
+}
+
+/* Color Green */
+.styleProducts a {
+text-decoration: none !important;
+color: inherit;
+}
+
+.styleProducts a:hover {
+color: #198754;
+}
+
+.styleProducts {
+transition: all 0.3s ease-in-out;
+border-radius: 8px;
+}
+
+.styleProducts:hover {
+border-color: #198754 !important;
+box-shadow: 0px 0px 10px rgba(25, 135, 84, 0.2);
+}
